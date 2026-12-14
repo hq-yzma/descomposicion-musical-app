@@ -1,0 +1,20 @@
+:root{--negro:#0b0b0b;--panel:#141311;--oro:#e2aa32;--oro-claro:#f6d98a;--texto:#ece6d8;--suave:#a9a194;--linea:#2c2822}
+*{box-sizing:border-box}
+html{background:var(--negro)}
+body{margin:0;background:var(--negro);color:var(--texto);font:17px/1.65 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--oro-claro);text-decoration-color:rgba(226,170,50,.5);text-underline-offset:3px}
+a:hover{color:var(--oro)}
+.marco{max-width:760px;margin:0 auto;padding:40px 22px 60px}
+header{text-align:center;padding:28px 0 18px;border-bottom:1px solid var(--linea)}
+header img{width:150px;height:150px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--oro);font-weight:600;line-height:1.2}
+h1{font-size:2.5rem;margin:.4em 0 .1em;letter-spacing:.01em}
+h2{font-size:1.6rem;margin:2em 0 .5em}
+h3{font-size:1.25rem;margin:1.4em 0 .3em}
+.lema{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.35rem;color:var(--oro-claro);margin:.2em 0 0}
+.nota{color:var(--suave);font-size:.92rem}
+.tarjeta{background:var(--panel);border:1px solid var(--linea);border-left:3px solid var(--oro);border-radius:6px;padding:16px 20px;margin:1.4em 0}
+ul{padding-left:1.2em}li{margin:.3em 0}
+code{font-size:.85em;color:var(--oro-claro);background:#1d1b17;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+nav{text-align:center;margin-top:10px;font-size:.95rem}nav a{margin:0 10px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--linea);text-align:center;color:var(--suave);font-size:.88rem}
